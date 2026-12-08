@@ -5,8 +5,8 @@ import St from 'gi://St';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
 
-const SIZE = 2;              // px do gatilho no canto
-const COOLDOWN_US = 600000;  // 0,6 s entre acionamentos
+const SIZE = 2;
+const COOLDOWN_US = 600000;
 
 export default class ShowDesktopCorner extends Extension {
     enable() {
