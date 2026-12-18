@@ -1,7 +1,11 @@
 {
-  "uuid": "show-desktop-corner@local",
+  "uuid": "show-desktop-corner@shovelcheco2.github.io",
   "name": "Show Desktop Corner",
   "description": "Mostra a área de trabalho ao levar o mouse ao canto inferior direito. De novo, restaura as janelas.",
-  "shell-version": ["50"],
-  "version": 1
+  "url": "https://github.com/shovelcheco2/show-desktop-corner",
+  "shell-version": [
+    "50"
+  ],
+  "version": 1,
+  "version-name": "1.0.0"
 }
